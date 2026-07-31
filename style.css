@@ -1,0 +1,376 @@
+ /* =================================
+   CLIENTE FÁCIL - STYLE
+================================= */
+
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+
+
+
+body{
+
+    background:#f1f5f9;
+    color:#333;
+
+}
+
+
+
+
+/* =========================
+   TELAS LOGIN/CADASTRO
+========================= */
+
+
+.tela{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+
+
+.card-login{
+
+    background:white;
+
+    width:90%;
+
+    max-width:400px;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,0.15);
+
+    text-align:center;
+
+}
+
+
+
+.card-login h1{
+
+    color:#2563eb;
+
+    margin-bottom:10px;
+
+}
+
+
+
+.card-login p{
+
+    color:#666;
+
+    margin-bottom:20px;
+
+}
+
+
+
+
+input{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-bottom:12px;
+
+    border:1px solid #ccc;
+
+    border-radius:8px;
+
+    font-size:16px;
+
+}
+
+
+
+
+button{
+
+    width:100%;
+
+    padding:12px;
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    margin-top:8px;
+
+    font-size:16px;
+
+}
+
+
+
+button:hover{
+
+    background:#1d4ed8;
+
+}
+
+
+
+.secundario{
+
+    background:#64748b;
+
+}
+
+
+
+.secundario:hover{
+
+    background:#475569;
+
+}
+
+
+
+
+/* =========================
+   SISTEMA
+========================= */
+
+
+header{
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:20px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+
+
+header button{
+
+    width:auto;
+
+    background:#dc2626;
+
+}
+
+
+
+.layout{
+
+    display:flex;
+
+    min-height:calc(100vh - 90px);
+
+}
+
+
+
+
+/* MENU */
+
+
+.menu{
+
+    width:230px;
+
+    background:white;
+
+    padding:20px;
+
+}
+
+
+
+.menu button{
+
+    margin-bottom:10px;
+
+}
+
+
+
+
+
+/* CONTEÚDO */
+
+
+main{
+
+    flex:1;
+
+    padding:25px;
+
+}
+
+
+
+.pagina{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    box-shadow:0 4px 15px rgba(0,0,0,.1);
+
+}
+
+
+
+
+
+/* ESCONDER */
+
+.escondido{
+
+    display:none;
+
+}
+
+
+
+
+/* =========================
+   DASHBOARD
+========================= */
+
+
+.cards{
+
+    display:flex;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+
+
+.card{
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:25px;
+
+    border-radius:12px;
+
+    flex:1;
+
+    min-width:200px;
+
+    text-align:center;
+
+}
+
+
+
+.card p{
+
+    font-size:32px;
+
+    font-weight:bold;
+
+}
+
+
+
+
+
+/* LISTAS */
+
+
+ul{
+
+    margin-top:20px;
+
+}
+
+
+
+li{
+
+    list-style:none;
+
+    background:#f8fafc;
+
+    padding:15px;
+
+    margin-bottom:10px;
+
+    border-radius:8px;
+
+    border-left:5px solid #2563eb;
+
+}
+
+
+
+
+
+/* CELULAR */
+
+
+@media(max-width:768px){
+
+
+    .layout{
+
+        flex-direction:column;
+
+    }
+
+
+    .menu{
+
+        width:100%;
+
+    }
+
+
+    header{
+
+        flex-direction:column;
+
+        gap:10px;
+
+    }
+body{
+ background:red;
+
+}
+
+}

@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cliente Fácil</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+<!-- =========================
+     TELA DE LOGIN
+========================= -->
+
+<div id="login" class="tela">
+
+<div class="card-login">
+
+<h1>Cliente Fácil</h1>
+
+<p>Gestão completa para empresas</p>
+
+
+<input 
+id="usuario"
+type="text"
+placeholder="Usuário">
+
+
+<input 
+id="senha"
+type="password"
+placeholder="Senha">
+
+
+<button onclick="login()">
+Entrar
+</button>
+
+
+<button 
+class="secundario"
+onclick="abrirCadastro()">
+
+Criar conta
+
+</button>
+
+
+</div>
+
+</div>
+
+
+
+
+<!-- =========================
+     CADASTRO DE EMPRESA
+========================= -->
+
+
+<div id="cadastro" class="tela escondido">
+
+
+<div class="card-login">
+
+
+<h1>Criar empresa</h1>
+
+
+<input 
+id="nomeEmpresa"
+type="text"
+placeholder="Nome da empresa">
+
+
+<input 
+id="novoUsuario"
+type="text"
+placeholder="Criar usuário">
+
+
+<input 
+id="novaSenha"
+type="password"
+placeholder="Criar senha">
+
+
+<button onclick="criarConta()">
+
+Cadastrar
+
+</button>
+
+
+<button 
+class="secundario"
+onclick="voltarLogin()">
+
+Voltar
+
+</button>
+
+
+</div>
+
+
+</div><!-- =========================
+     SISTEMA PRINCIPAL
+========================= -->
+
+
+<div id="sistema" class="escondido">
+
+
+<header>
+
+<h1>Cliente Fácil</h1>
+
+<p id="empresaLogada">
+Bem-vindo
+</p>
+
+
+<button onclick="sair()">
+Sair
+</button>
+
+
+</header>
+
+
+
+
+<div class="layout">
+
+
+
+<!-- MENU LATERAL -->
+
+<nav class="menu">
+
+
+<button onclick="abrirPagina('dashboard')">
+📊 Dashboard
+</button>
+
+
+<button onclick="abrirPagina('clientes')">
+👥 Clientes
+</button>
+
+
+<button onclick="abrirPagina('produtos')">
+📦 Produtos
+</button>
+
+
+<button onclick="abrirPagina('vendas')">
+💰 Vendas
+</button>
+
+
+<button onclick="abrirPagina('orcamentos')">
+🧾 Orçamentos
+</button>
+
+
+</nav>
+
+
+
+
+<!-- CONTEÚDO -->
+
+
+<main>
+
+
+
+<section id="dashboard" class="pagina">
+
+
+<h2>Dashboard</h2>
+
+
+
+<div class="cards">
+
+
+
+<div class="card">
+
+<h3>Faturamento</h3>
+<div class="card">
+<p id="totalFaturamento">
+R$ 0,00
+</p>
+</div>
+
+<h3>Clientes</h3>
+
+<p id="totalClientes">
+0
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h3>Produtos</h3>
+
+<p id="totalProdutos">
+0
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h3>Vendas</h3>
+
+<p id="totalVendas">
+0
+</p>
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<!-- =========================
+     CLIENTES
+========================= -->
+
+
+<section id="clientes" class="pagina escondido">
+
+
+<h2>Clientes</h2>
+
+
+
+<input 
+id="pesquisaCliente"
+placeholder="Pesquisar cliente">
+
+
+
+<input 
+id="nomeCliente"
+placeholder="Nome do cliente">
+
+
+
+<input 
+id="telefoneCliente"
+placeholder="Telefone">
+
+
+
+<input 
+id="emailCliente"
+placeholder="E-mail">
+
+
+
+<button onclick="salvarCliente()">
+
+Salvar cliente
+
+</button>
+
+
+
+<ul id="listaClientes">
+
+</ul>
+
+
+</section>
+
+
+
+
+
+<!-- =========================
+     PRODUTOS
+========================= -->
+
+
+<section id="produtos" class="pagina escondido">
+
+
+<h2>Produtos</h2>
+
+
+
+<input
+id="nomeProduto"
+placeholder="Nome do produto">
+
+
+
+<input
+id="precoProduto"
+placeholder="Preço">
+
+
+
+<input
+id="estoqueProduto"
+placeholder="Quantidade em estoque">
+
+
+
+<button onclick="salvarProduto()">
+
+Salvar produto
+
+</button>
+
+
+
+<ul id="listaProdutos">
+
+</ul>
+
+
+</section><!-- =========================
+     VENDAS
+========================= -->
+
+
+<section id="vendas" class="pagina escondido">
+
+
+<h2>Vendas</h2>
+
+
+
+<input
+id="clienteVenda"
+placeholder="Cliente">
+
+
+
+<input
+id="produtoVenda"
+placeholder="Produto">
+
+
+
+<input
+id="valorVenda"
+placeholder="Valor">
+
+
+
+<button onclick="salvarVenda()">
+
+Registrar venda
+
+</button>
+
+
+
+<ul id="listaVendas">
+
+</ul>
+
+
+</section>
+
+
+
+
+
+<!-- =========================
+     ORÇAMENTOS
+========================= -->
+
+
+<section id="orcamentos" class="pagina escondido">
+
+
+<h2>Orçamentos</h2>
+
+
+
+<input
+id="clienteOrcamento"
+placeholder="Cliente">
+
+
+
+<input
+id="descricaoOrcamento"
+placeholder="Descrição">
+
+
+
+<input
+id="valorOrcamento"
+placeholder="Valor">
+
+
+
+<button onclick="salvarOrcamento()">
+
+Criar orçamento
+
+</button>
+
+
+
+<ul id="listaOrcamentos">
+
+</ul>
+
+
+</section>
+
+
+
+</main>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<!-- =========================
+     JAVASCRIPT
+========================= -->
+
+
+<script src="app.js"></script>
+
+<script src="login.js"></script>
+
+<script src="clientes.js"></script>
+
+<script src="produtos.js"></script>
+
+<script src="vendas.js"></script>
+
+<script src="dashboard.js"></script>
+
+<script src="orcamentos.js"></script>
+
+
+
+
+</body>
+
+</html> 
